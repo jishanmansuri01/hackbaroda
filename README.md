@@ -70,3 +70,5 @@ npm run dev
 ## 👨‍💻 Built By
 
 **Jishan Mansuri** — Solo Developer — HackBaroda 2026
+Core Team member Coder's corner
+mansurijishan187@gmail.com
