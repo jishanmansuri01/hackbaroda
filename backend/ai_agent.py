@@ -21,7 +21,7 @@ def generate(prompt: str) -> str:
     try:
         response = client.chat.completions.create(
             model=MODEL,
-            messages=[{"role": "user", "content": prompt}],
+            messages=[{"role": "user", "content": prompt}], 
             max_tokens=1000
         )
         return response.choices[0].message.content.strip()
